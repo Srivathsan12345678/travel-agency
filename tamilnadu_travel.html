@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tamil Nadu Travel Agency</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    color:#333;
+}
+header{
+    background:#023047;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+nav{
+    background:#0353a4;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+nav a{
+    color:#fff;
+    padding:14px 20px;
+    text-decoration:none;
+    font-weight:bold;
+}
+nav a:hover{
+    background:#023047;
+}
+section{
+    padding:40px 20px;
+}
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#023047;
+}
+
+/* Destinations */
+.destinations{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
+    gap:15px;
+    max-width:1000px;
+    margin:auto;
+}
+.place{
+    background:#fff;
+    padding:20px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    transition:0.3s;
+    font-weight:bold;
+}
+.place:hover{
+    background:#0353a4;
+    color:#fff;
+    transform:translateY(-5px);
+}
+
+/* Table */
+table{
+    width:95%;
+    max-width:1100px;
+    margin:auto;
+    border-collapse:collapse;
+    background:#fff;
+}
+th, td{
+    padding:12px;
+    border:1px solid #ccc;
+    text-align:left;
+}
+th{
+    background:#0353a4;
+    color:white;
+    text-align:center;
+}
+
+/* Booking Form */
+.form-box{
+    max-width:450px;
+    margin:auto;
+    background:#fff;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+input, select, button{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+button{
+    background:#023047;
+    color:#fff;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+button:hover{
+    background:#0353a4;
+}
+
+/* Footer */
+footer{
+    background:#023047;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Tamil Nadu Travel Agency</h1>
+<p>Explore Famous Tourist & Temple Destinations</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#destinations">Destinations</a>
+<a href="#packages">Packages</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<h2>Welcome</h2>
+<p style="text-align:center;max-width:750px;margin:auto;">
+We offer customized travel packages covering famous temples, hill stations, and coastal destinations across Tamil Nadu.
+</p>
+</section>
+
+<section id="destinations">
+<h2>📍 Tamil Nadu Districts</h2>
+<div class="destinations">
+<div class="place">Chennai</div>
+<div class="place">Madurai</div>
+<div class="place">Trichy</div>
+<div class="place">Thanjavur</div>
+<div class="place">Rameswaram</div>
+<div class="place">Kanyakumari</div>
+<div class="place">Ooty</div>
+<div class="place">Kodaikanal</div>
+</div>
+</section>
+
+<section id="packages">
+<h2>📦 Travel Packages & Places Covered</h2>
+
+<table>
+<tr>
+<th>Package Name</th>
+<th>District</th>
+<th>Places Covered</th>
+<th>Duration</th>
+<th>Cost</th>
+</tr>
+
+<tr>
+<td>Madurai Temple Tour</td>
+<td>Madurai</td>
+<td>
+• Meenakshi Amman Temple<br>
+• Pazhamudircholai Murugan Temple<br>
+• Pandi Muni Temple<br>
+• Thirumalai Nayakkar Palace
+</td>
+<td>2 Days</td>
+<td>₹5,000</td>
+</tr>
+
+<tr>
+<td>Trichy Spiritual Package</td>
+<td>Trichy</td>
+<td>
+• Rockfort (Ucchi Pillayar Temple)<br>
+• Srirangam Ranganathar Temple<br>
+• Samayapuram Mariamman Temple
+</td>
+<td>2 Days</td>
+<td>₹5,500</td>
+</tr>
+
+<tr>
+<td>Thanjavur Heritage Tour</td>
+<td>Thanjavur</td>
+<td>
+• Brihadeeswarar Temple<br>
+• Saraswathi Mahal Library<br>
+• Schwartz Church
+</td>
+<td>1 Day</td>
+<td>₹4,000</td>
+</tr>
+
+<tr>
+<td>Rameswaram Pilgrimage</td>
+<td>Rameswaram</td>
+<td>
+• Ramanathaswamy Temple<br>
+• Agni Theertham<br>
+• Dhanushkodi
+</td>
+<td>2 Days</td>
+<td>₹6,000</td>
+</tr>
+
+<tr>
+<td>Hill Station Package</td>
+<td>Ooty & Kodaikanal</td>
+<td>
+• Ooty Lake<br>
+• Botanical Garden<br>
+• Coaker’s Walk<br>
+• Pillar Rocks
+</td>
+<td>4 Days</td>
+<td>₹12,000</td>
+</tr>
+
+<tr>
+<td>Beach & Sunset Tour</td>
+<td>Chennai & Kanyakumari</td>
+<td>
+• Marina Beach<br>
+• Vivekananda Rock Memorial<br>
+• Thiruvalluvar Statue<br>
+• Sunset Point
+</td>
+<td>3 Days</td>
+<td>₹10,000</td>
+</tr>
+
+</table>
+</section>
+
+<section id="booking">
+<h2>📝 Book Your Trip</h2>
+
+<div class="form-box">
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+
+<select required>
+<option value="">Select Package</option>
+<option>Madurai Temple Tour</option>
+<option>Trichy Spiritual Package</option>
+<option>Thanjavur Heritage Tour</option>
+<option>Rameswaram Pilgrimage</option>
+<option>Hill Station Package</option>
+<option>Beach & Sunset Tour</option>
+</select>
+
+<input type="date" required>
+<button type="submit">Book Now</button>
+</form>
+</div>
+</section>
+
+<footer id="contact">
+<p>📞 Contact: 98765 43210 | ✉️ tntravel@gmail.com</p>
+<p>© 2026 Tamil Nadu Travel Agency</p>
+</footer>
+
+</body>
+</html>
